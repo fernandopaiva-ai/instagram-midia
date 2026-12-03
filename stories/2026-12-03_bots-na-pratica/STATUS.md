@@ -3,7 +3,7 @@
 Situação: revisado pelo Claude, aguardando aprovação de Fernando
 
 Sequência proposta (9:16, JPEG)
-1. v4_00-o-que-sao-bots.jpg (abertura com Grok Bot, Dot e Claude Code; substitui v2 e v3)
+1. v5_00-o-que-sao-bots.jpg (abertura com Grok Bot, Dot e Claude Duet; substitui v2, v3 e v4)
 2. v2_01-relato-whatsapp.jpg (contador 02 / 03)
 3. v2_02-assinador-govbr.jpg (contador 03 / 03)
 
@@ -16,3 +16,4 @@ Histórico
 - 03/12 Claude criou a abertura e renumerou 01 e 02 como v2
 - 03/12 19:25 abertura reescrita (v3_00) a pedido de Fernando: bots como secretários de IA, Grok Bot e Dot
 - 03/12 19:30 abertura v4: inclui Claude Code e a palavra proatividade, pedido de Fernando
+- 03/12 19:35 abertura v5: Claude Code trocado por Claude Duet (erro apontado por Fernando), datas de lançamento conferidas
