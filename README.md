@@ -10,8 +10,8 @@ Esta pasta é pública. O Instagram busca as mídias pelo GitHub Pages:
 | Quem | Faz o quê |
 |---|---|
 | GPT | Cria as artes e grava as versões na pasta do post |
-| Grok | Cuida da agenda e dos vídeos, e grava os vídeos em `reels/` |
-| Claude | Revisa a estratégia e as copies, confere o formato e publica no Instagram pelo Windsor.ai |
+| Grok | Cuida da agenda e dos vídeos, grava os vídeos em `reels/` e faz a leitura de desempenho dos posts, Reels e Stories |
+| Claude | Revisa a estratégia e as copies, confere o formato e executa a publicação no Instagram pelo Windsor.ai |
 | Fernando | Aprova a imagem final e a legenda de cada post |
 
 ## Fluxo de cada post
