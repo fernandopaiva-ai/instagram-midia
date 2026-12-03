@@ -1,9 +1,10 @@
 # 2026-12-26 · linha K · formato IMG · carreira-executiva
 
-Situação: **rascunho**
+Situação: **revisado pelo Claude** (aguarda aprovação de Fernando)
 Data de publicação: 26/12 na grade original. Nova data a definir por Fernando se a original já passou.
 
 Onde está o trabalho hoje (levantamento de 03/12): E-IG2, grupo K. Texto aprovado na R2. Arte da R2 com fonte errada.
 
 ## Histórico
 - 03/12/2026 · Claude · pasta criada a partir da grade da V2.
+- 03/12/2026 · Claude · artes da R3 gráfica: fonte do Lote 1, sublinhado sob a frase inteira, dois níveis de texto e assinatura @fernando_paiva. Arquivos em PNG e JPEG (01.jpg em diante). Legenda aprovada por Fernando em 03/12. Texto conferido contra a R2, sem alteração.
