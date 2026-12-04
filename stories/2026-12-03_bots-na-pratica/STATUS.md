@@ -18,3 +18,4 @@ Histórico
 - 03/12 19:30 abertura v4: inclui Claude Code e a palavra proatividade, pedido de Fernando
 - 03/12 19:35 abertura v5: Claude Code trocado por Claude Duet (erro apontado por Fernando), datas de lançamento conferidas
 - 03/12 19:27 publicado via Windsor, em ordem: v5_00 (media 18129943741906029), v2_01 (18117136532155504), v2_02 (18115878752612261). Expira em 24h.
+- 04/12 10:23 leitura: tela 1 alcance 98 saídas 8; tela 2 alcance 94 saídas 4 respostas 1 envios 1; tela 3 alcance 91 saídas 15 respostas 0. Retenção 1→3: 91/98 = 92,9%.
