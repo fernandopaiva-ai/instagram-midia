@@ -23,7 +23,7 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 
 | Data | Hora | Linha | Tema | Arquivos | Situação | Produção |
 |---|---|---|---|---|---|---|
-| 06 dom | 19h | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3_* | aprovado; Claude publica | Claude |
+| 06 dom | 19h | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3_* | publicado 19:02, https://www.instagram.com/p/Dgn4VnoCLMU/ | Claude |
 | 07 seg | 8h | IA | Você deixaria um bot comprar por você? | pasta 06/12 global-payments, 01 a 07 + legenda_v2 | aprovado | IA da Meta |
 | 07 seg | 19h | IA | Duda, a IA que atende os leads | pasta 06/12 duda, v3_* | aprovado; logo e programação pela IA da Meta | Claude e IA da Meta |
 | 08 ter | 19h | R | Entrevista fora do roteiro | pasta 08/12, v3_* | aprovado; IA da Meta programa no app | Claude |
