@@ -19,17 +19,19 @@ Versão 1 | 06/12/2026 | Gestão e curadoria: Claude. Substitui docs/AGENDA.md.
 | Grok | Imagem, a decidir por Fernando |
 
 ## Feed
-| Data | Linha | Tema | Origem | Situação | Produção |
-|---|---|---|---|---|---|
-| 06 dom | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3 | pronto; horário a confirmar (19h ocupado) | Claude |
-| 06 dom 19h | IA | Você deixaria um bot comprar por você? (Global Payments, Agentic Commerce Report 2026) | programado no app pela IA da Meta | programado; conferir o dado de 59% | IA da Meta |
-| 07 seg | IA | Duda, a IA que atende os leads | pasta 06/12 | converter ao modelo novo | Claude |
-| 08 ter | R | Como eu entrevisto executivos hoje | pasta 08/12 | converter | Claude |
-| 09 qua | H | 22 anos, 11 pessoas mais velhas | pasta 01/12 | converter e corrigir "fui promovido" | Claude |
-| 10 qui | IA | A IA que lê o nosso CRM | pasta 09/12 | converter | GPT |
-| 11 sex | R | Defina o problema antes do perfil | pasta 13/12 | converter | GPT |
-| 12 sáb | K | Conte como o resultado foi construído | pasta 05/12 | converter | GPT |
-| 13 dom | R | Executivo bom, empresa boa, contratação errada | pasta 17/12 | converter | GPT |
+Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 06/12).
+
+| Data | Hora | Linha | Tema | Arquivos | Situação | Produção |
+|---|---|---|---|---|---|---|
+| 06 dom | 19h | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3_* | aprovado | Claude |
+| 07 seg | 8h | IA | Você deixaria um bot comprar por você? | pasta 06/12 global-payments, 01 a 07 + legenda_v2 | aprovado | IA da Meta |
+| 07 seg | 19h | IA | Duda, a IA que atende os leads | pasta 06/12 duda, v3_* | pronto, aguarda aprovação | Claude |
+| 08 ter | 19h | R | Entrevista fora do roteiro | pasta 08/12, v3_* | pronto, aguarda aprovação | Claude |
+| 09 qua | 19h | H | 11 pessoas mais experientes do que eu | pasta 01/12, v3_* | pronto, aguarda aprovação; idade 23 a confirmar | Claude |
+| 10 qui | 19h | IA | A IA cobra o meu time antes de eu chegar | pasta 09/12, v3_* | pronto, aguarda aprovação | Claude |
+| 11 sex | 19h | R | Defina o problema antes do perfil (imagem única) | pasta 13/12, v3_01 | pronto, aguarda aprovação | Claude |
+| 12 sáb | 19h | K | Conte o resultado e o caminho (imagem única) | pasta 05/12, v3_01 | pronto, aguarda aprovação | Claude |
+| 13 dom | 19h | R | Executivo bom, empresa boa, contratação errada | pasta 17/12, v3_* | pronto, aguarda aprovação | Claude |
 | 14 seg | H | A startup que o conselho mandou parar | pasta 14/12 | copy v2 pronta, falta arte | GPT |
 | 15 ter | R | Implantar não é gerir | pasta 16/12 | converter | GPT |
 | 16 qua | H | Decisões certas tomadas tarde | pasta 10/12 | converter | GPT |

@@ -10,3 +10,5 @@ Onde está o trabalho hoje (levantamento de 03/12): Correção não feita: monta
 - 03/12/2026 · Claude · arte refeita no padrão da R3 (fonte do Lote 1, sublinhado sob a frase inteira, dois níveis de texto, assinatura @fernando_paiva), em PNG e JPEG. Arte refeita com a história dos 22 anos (Lote01_Correcoes) e a foto do Lote 1 com o fundo borrado.
 - 03/12/2026 · Claude · capa refeita a pedido de Fernando: foto original, com desfoque só sobre os textos do CRM atrás dele. Pessoa e fundo sem outro tratamento.
 - 03/12/2026 · Fernando · aprovou a capa refeita e pediu que este post não seja o primeiro. Entra mais à frente, depois que o público conhecer outros conteúdos.
+
+- 06/12 · Claude · v3 no modelo novo (v3_*.jpg, v3_legenda.txt), feita a partir da copy aprovada. Originais preservados.

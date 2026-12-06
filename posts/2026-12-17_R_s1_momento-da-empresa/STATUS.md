@@ -8,3 +8,5 @@ Onde está o trabalho hoje (levantamento de 03/12): Originais não localizados. 
 ## Histórico
 - 03/12/2026 · Claude · pasta criada a partir da grade da V2.
 - 03/12/2026 · Claude · arte refeita no padrão da R3 (fonte do Lote 1, sublinhado sob a frase inteira, dois níveis de texto, assinatura @fernando_paiva), em PNG e JPEG. Texto dos slides do pacote complementar de 29/11, que é cópia do pacote-mestre. Original s1 não localizado.
+
+- 06/12 · Claude · v3 no modelo novo (v3_*.jpg, v3_legenda.txt), feita a partir da copy aprovada. Originais preservados.
