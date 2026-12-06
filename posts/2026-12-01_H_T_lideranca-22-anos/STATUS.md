@@ -12,3 +12,4 @@ Onde está o trabalho hoje (levantamento de 03/12): Correção não feita: monta
 - 03/12/2026 · Fernando · aprovou a capa refeita e pediu que este post não seja o primeiro. Entra mais à frente, depois que o público conhecer outros conteúdos.
 
 - 06/12 · Claude · v3 no modelo novo (v3_*.jpg, v3_legenda.txt), feita a partir da copy aprovada. Originais preservados.
+- 06/12 14:48 · Fernando aprovou a v3 (arte e legenda), inclusive os 23 anos no post 01/12.
