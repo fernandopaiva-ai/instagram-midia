@@ -68,6 +68,7 @@ Antes de publicar, a IA da Meta refaz a abertura de cada corte: no Trial do "99%
 | 26 sáb | 19h | 02 Hora de voo |
 | 30 qua | 19h | 08 Se não desenhar, alguém desenha (refeito) |
 
-## Stories
-- 08, 15 e 22/12: link do diagnóstico, postados por Fernando no app (a conexão não põe link).
-- Demais dias: livres, bastidores.
+## Stories | decisão de Fernando, 06/12 17:42
+- Todo dia: Story repostando o post do feed, programado pela IA da Meta junto com o post.
+- Sem link, sem quiz e sem diagnóstico em dezembro. A fase é de autoridade e seguidores: a base hoje é quem já seguia, então nenhuma chamada de venda.
+- A única chamada é o "Siga @fernando_paiva" das legendas.

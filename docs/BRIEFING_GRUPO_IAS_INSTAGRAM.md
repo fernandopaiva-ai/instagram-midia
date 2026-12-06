@@ -128,7 +128,7 @@ Aprendizados:
 - Sem arte, com o GPT: 14, 20, 21, 22, 24, 27, 28 e 30/12.
 - Aprovado, sem data: 01/12, os 22 anos de liderança.
 - O 11/12 seria o terceiro post sobre a Adobe; proposta de tirar do calendário.
-- Stories com link para o diagnóstico (quiz.audensedu.com.br) previstos em 08, 15 e 22/12; saem pelo app, porque a conexão não põe link.
+- Sem link, quiz ou diagnóstico em dezembro (decisão de 06/12). A fase é de autoridade e seguidores; nenhuma chamada de venda. Stories só repostam o feed.
 
 ## Fontes
 
