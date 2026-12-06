@@ -69,7 +69,7 @@ Antes de publicar, a IA da Meta refaz a abertura de cada corte: no Trial do "99%
 | 16 qua | 06 Repatriar o pernambucano |
 | 19 sáb | 05 Curso perecível |
 | 23 qua | 01 Pescar no aquário do vizinho |
-| 26 sáb | 02 Hora de voo |
+| 26 sáb | vaga (Hora de voo saiu como Trial em 06/12, 19:20) |
 | 30 qua | 08 Se não desenhar, alguém desenha (refeito) |
 
 ## Stories | decisão de Fernando, 06/12 17:42
