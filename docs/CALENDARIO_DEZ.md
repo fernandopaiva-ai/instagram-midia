@@ -20,7 +20,7 @@ Versão 1 | 06/12/2026 | Gestão e curadoria: Claude. Substitui docs/AGENDA.md.
 ## Feed
 | Data | Linha | Tema | Origem | Situação | Produção |
 |---|---|---|---|---|---|
-| 06 dom 12h | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3 | pronto, publica às 12h | Claude |
+| 06 dom | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3 | pronto; horário a confirmar (19h ocupado) | Claude |
 | 06 dom 19h | IA | Você deixaria um bot comprar por você? (Global Payments, Agentic Commerce Report 2026) | programado no app pela IA da Meta | programado; conferir o dado de 59% | IA da Meta |
 | 07 seg | IA | Duda, a IA que atende os leads | pasta 06/12 | converter ao modelo novo | Claude |
 | 08 ter | R | Como eu entrevisto executivos hoje | pasta 08/12 | converter | Claude |
