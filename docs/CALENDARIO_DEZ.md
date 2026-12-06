@@ -55,7 +55,8 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 Saem: Adobe par T (11/12), terceiro post sobre o tema; IA sugere ao SDR (22/12), já publicado em 05/12.
 Post programado pela IA da Meta: 06/12 às 19h, carrossel sobre compra por agentes de IA.
 
-## Reels (complementares, 19h30)
+## Reels (complementares, 19h30) | aprovado por Fernando em 06/12 17:04
+A IA da Meta refaz os 3 primeiros segundos de cada corte, sobe a versão editada em reels/ como _v2 e programa no app. Os dois primeiros (09 e 12/12) editados ainda esta semana.
 Antes de publicar, a IA da Meta refaz a abertura de cada corte: no Trial do "99%", 65% pularam nos 3 primeiros segundos.
 | Data | Corte |
 |---|---|
