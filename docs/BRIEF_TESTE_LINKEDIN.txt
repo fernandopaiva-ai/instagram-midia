@@ -1,0 +1,21 @@
+TESTE · LinkedIn para Instagram, em carrossel
+@fernando_paiva
+
+Este arquivo é informação para o Claude decidir. Não define data, dia, horário nem lugar na grade. Datas, o que vai ao ar e o encaixe ficam com o Claude, que sobe no GitHub fernandopaiva-ai/instagram-midia.
+
+HIPÓTESE
+Um tema que estourou no LinkedIn pessoal performa no Instagram @fernando_paiva quando vira carrossel estático.
+
+MÉTRICA PRINCIPAL
+Compartilhamentos ÷ alcance.
+
+CRITÉRIO DE SUCESSO
+Leitura em 72 horas após a publicação: pelo menos 9 compartilhamentos por mil alcançados, e alcance acima de 194.
+
+Controle atual, só para ler o critério (não é meta de agenda):
+Fonte: Windsor Instagram, leitura de 06/12/2026 às 14h59 (horário de Recife).
+Mediana de 5 carrosséis já publicados no @fernando_paiva: alcance 194 e 3,97 compartilhamentos por mil alcançados.
+Só um desses 5 carrosséis já tinha 72 horas na leitura; a base ainda é fraca.
+Com n=2 no teste, o resultado é anedótico.
+
+Os candidatos e o que já existe de copy e arte estão em RANKING.txt e nas pastas 01_ep07_90dias e 02_09-11_entrevistar_executivos.

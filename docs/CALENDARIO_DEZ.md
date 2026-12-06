@@ -27,6 +27,7 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 | 07 seg | 8h | IA | Você deixaria um bot comprar por você? | pasta 06/12 global-payments, 01 a 07 + legenda_v2 | aprovado | IA da Meta |
 | 07 seg | 19h | IA | Duda, a IA que atende os leads | pasta 06/12 duda, v3_* | aprovado; logo Audens pela IA da Meta | Claude e IA da Meta |
 | 08 ter | 19h | R | Entrevista fora do roteiro | pasta 08/12, v3_* | aprovado | Claude |
+| 09 qua | 8h | R | 90 dias do diretor novo (teste LinkedIn para Instagram) | pasta 09/12 90-dias, v3_* | pronto, aguarda aprovação | Claude |
 | 09 qua | 19h | H | 11 pessoas mais experientes do que eu | pasta 01/12, v3_* | aprovado | Claude |
 | 10 qui | 19h | IA | A IA cobra o meu time antes de eu chegar | pasta 09/12, v3_* | aprovado; logo Audens pela IA da Meta | Claude e IA da Meta |
 | 11 sex | 19h | R | Defina o problema antes do perfil (imagem única) | pasta 13/12, v3_01 | aprovado | Claude |
