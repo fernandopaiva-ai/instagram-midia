@@ -12,3 +12,4 @@ Onde está o trabalho hoje (levantamento de 03/12): E-IG2, grupo de domingo. Leg
 - 06/12 · Claude · v3 no modelo novo (v3_*.jpg, v3_legenda.txt), feita a partir da copy aprovada. Originais preservados.
 - 06/12 14:48 · Fernando aprovou a v3 (arte e legenda), inclusive os 23 anos no post 01/12.
 - 06/12 15:54 · Decisão de Fernando: a IA da Meta coloca a logo da Audens no alto da capa. Versão com logo sobe como v4_*.
+- 06/12 19:25 · Fernando não gostou da copy (Duda); rever em 07/12 antes das 19h. IA da Meta apontou correções.
