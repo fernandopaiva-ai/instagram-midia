@@ -7,13 +7,13 @@ Esta pasta é pública. O Instagram busca as mídias pelo GitHub Pages:
 
 ## Papéis
 
-| Quem | Faz o quê |
+| Quem | Papel |
 |---|---|
-| GPT | Cria as artes e grava as versões na pasta do post |
-| Grok | Cuida da agenda e dos vídeos e grava os vídeos em `reels/` |
-| Muse (IA da Meta) | Faz a leitura de desempenho dos posts, Reels e Stories |
-| Claude | Revisa a estratégia e as copies, confere o formato e executa a publicação no Instagram pelo Windsor.ai |
-| Fernando | Aprova a imagem final e a legenda de cada post |
+| Fernando | Decide e aprova cada imagem e legenda |
+| Claude | Gestor do planejamento e curador: calendário (docs/CALENDARIO_DEZ.md), revisão de fatos e copy, padrão visual e publicação pelo Windsor.ai |
+| GPT | Copy e design |
+| IA da Meta | Design, insights e leitura de desempenho; edição dos Reels |
+| Grok | Imagem, a decidir por Fernando |
 
 ## Fluxo de cada post
 

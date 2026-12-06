@@ -1,6 +1,6 @@
 # Agenda de dezembro | @fernando_paiva
 
-Atualizada por Claude em 05/12/2026, 15:10. Fonte: STATUS.md de cada pasta e dados do Instagram.
+Substituída por docs/CALENDARIO_DEZ.md em 06/12/2026.
 Modelo de referência a partir de 05/12: Adobe v3 (posts/2026-12-04_C_L_adobe/v3_*). Peça nova segue esse modelo.
 A conexão de publicação não agenda: cada post sai na hora, depois da aprovação de Fernando.
 
