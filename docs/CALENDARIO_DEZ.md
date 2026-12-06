@@ -33,27 +33,31 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 | 11 sex | 19h | R | Defina o problema antes do perfil (imagem única) | pasta 13/12, v3_01 | aprovado; IA da Meta programa no app | Claude |
 | 12 sáb | 19h | K | Conte o resultado e o caminho (imagem única) | pasta 05/12, v3_01 | aprovado; IA da Meta programa no app | Claude |
 | 13 dom | 19h | R | Executivo bom, empresa boa, contratação errada | pasta 17/12, v3_* | aprovado; IA da Meta programa no app | Claude |
-| 14 seg | 19h | H | A startup que o conselho mandou parar | pasta 14/12 | copy v2 pronta, falta arte | GPT |
-| 15 ter | 19h | R | Implantar não é gerir | pasta 16/12 | converter | GPT |
-| 16 qua | 19h | H | Decisões certas tomadas tarde | pasta 10/12 | converter | GPT |
-| 17 qui | 19h | K | Potencial é aposta, resultado é evidência | pasta 19/12 | converter | GPT |
-| 18 sex | 19h | C | Microsoft | pasta 18/12 | converter; notícia de out/2025 | GPT |
-| 19 sáb | 19h | H | Contratar acima do nível da estrutura | pasta 15/12 | converter | GPT |
-| 20 dom | 19h | R | Contribuição individual no resultado coletivo | pasta 23/12 | converter | GPT |
-| 21 seg | 19h | H | Escola pública | pasta 21/12 | sem texto, depende de Fernando | GPT |
-| 22 ter | 19h | IA | Aplicação real de IA | pasta 30/12 | sem texto | GPT |
-| 23 qua | 19h | K | Quanto mais alto, menos é sobre salário | pasta 12/12 | converter | GPT |
-| 24 qui | 19h | IA | Natal | pasta 24/12 | sem texto | GPT |
-| 25 sex | 19h | H | História real | pasta 20/12 | sem texto, depende de Fernando | GPT |
-| 26 sáb | 19h | K | Se você não desenha sua carreira | pasta 26/12 | converter | GPT |
-| 27 dom | 19h | Livro | O livro que eu apliquei | pasta 27/12 | sem texto, depende de Fernando | GPT |
-| 28 seg | 19h | H | Fundação da Audens em 2015, na sala 2x2 | pasta 28/12 | história contada em 05/12, falta copy | Claude e GPT |
-| 29 ter | 19h | R | Por que cada mudança de empresa aconteceu | pasta 29/12 | converter | GPT |
-| 30 qua | 19h | C | Notícia nova sobre a cadeira do topo | nova | substitui o 2º Microsoft (notícia antiga) | IA da Meta e GPT |
-| 31 qui | 19h | R | Antes de abrir uma vaga no próximo ano | pasta 31/12 | converter | GPT |
+| 14 seg | 19h | H | A startup que o conselho mandou parar | pasta 14/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 15 ter | 19h | R | Implantar não é gerir | pasta 16/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 16 qua | 19h | H | Decisões certas tomadas tarde | pasta 10/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 17 qui | 19h | K | Potencial é aposta, resultado é evidência | pasta 19/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 18 sex | 19h | C | Notícia nova sobre a cadeira do topo | nova | IA da Meta acha a notícia; Claude escreve e confere | IA da Meta e Claude |
+| 19 sáb | 19h | H | Contratar acima do nível da estrutura | pasta 15/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 20 dom | 19h | R | Contribuição individual no resultado coletivo | pasta 23/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 21 seg | 19h | H | Substitui escola pública (adiada por decisão de Fernando) | a definir; candidato ep06 do LinkedIn | Claude escolhe e escreve | Claude |
+| 22 ter | 19h | IA | Aplicação real de IA | pasta 30/12 | depende do relato de Fernando | GPT |
+| 23 qua | 19h | K | Quanto mais alto, menos é sobre salário | pasta 12/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 24 qui | 19h | IA | Natal | pasta 24/12 | depende do relato de Fernando | GPT |
+| 25 sex | 19h | H | História real | pasta 20/12 | depende do relato de Fernando | GPT |
+| 26 sáb | 19h | K | Se você não desenha sua carreira | pasta 26/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 27 dom | 19h | Livro | O livro que eu apliquei | pasta 27/12 | depende do relato de Fernando | GPT |
+| 28 seg | 19h | H | Fundação da Audens em 2015, na sala 2x2 | pasta 28/12 | história contada por Fernando em 05/12; Claude escreve | Claude |
+| 29 ter | 19h | R | Por que cada mudança de empresa aconteceu | pasta 29/12 | texto aprovado; Claude passa ao modelo novo | Claude |
+| 30 qua | 19h | C | Notícia nova sobre a cadeira do topo | nova | IA da Meta acha a notícia; Claude escreve e confere | IA da Meta e Claude |
+| 31 qui | 19h | R | Antes de abrir uma vaga no próximo ano | pasta 31/12 | texto aprovado; Claude passa ao modelo novo | Claude |
 
 Saem: Adobe par T (11/12), terceiro post sobre o tema; IA sugere ao SDR (22/12), já publicado em 05/12.
 Post programado pela IA da Meta: 06/12 às 19h, carrossel sobre compra por agentes de IA.
+
+## Prazos de 14 a 31/12 | aprovado por Fernando em 06/12 17:43
+- 14 a 20/12: Claude entrega até 08/12; Fernando aprova até 12/12.
+- 21 a 31/12: entrega até 15/12; aprovação até 19/12.
 
 ## Reels (complementares, 19h30) | aprovado por Fernando em 06/12 17:04
 A IA da Meta refaz os 3 primeiros segundos de cada corte, sobe a versão editada em reels/ como _v2 e programa no app. Os dois primeiros (09 e 12/12) editados ainda esta semana.
