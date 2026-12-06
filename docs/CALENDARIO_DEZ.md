@@ -5,6 +5,7 @@ Versão 1 | 06/12/2026 | Gestão e curadoria: Claude. Substitui docs/AGENDA.md.
 ## Regras
 - Todo dia tem pelo menos 1 post no feed. Reels e Stories são complementares.
 - Toda peça nova ou refeita segue o modelo Adobe v3 (posts/2026-12-04_C_L_adobe/v3_*).
+- Legenda sem link de fonte. Os fatos são conferidos por Claude antes da publicação, sem mostrar a conferência no post (decisão de Fernando, 06/12).
 - Publicação só com aprovação de Fernando da imagem e da legenda. Horário padrão 19h (melhor alcance até aqui, 1 leitura só).
 - Aprovação em lote por semana: 07 a 13/12 até 07/12 às 12h; 14 a 20/12 até 12/12; 21 a 31/12 até 19/12.
 

@@ -9,3 +9,4 @@ Onde está o trabalho hoje: carrossel v2 no modelo matéria (7 slides), refeito 
 - 05/12/2026 · Lico · carrossel refeito no modelo Adobe (v2, 7 slides).
 - 06/12/2026 · Lico · agendado para 06/12 19:00 (media_fbid 17942714106162074). Arquivos subidos ao repositório.
 - 06/12 · Claude · legenda_v2.txt com duas frases reescritas (aprovado por Fernando 11:16). Link da fonte mantido até decisão. Artes sem mudança. Original preservado.
+- 06/12 11:25 · Claude · linha do link de fonte retirada da legenda_v2 (decisão de Fernando: sem link de fonte nas legendas).
