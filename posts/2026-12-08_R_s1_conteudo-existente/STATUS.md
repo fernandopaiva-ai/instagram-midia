@@ -11,3 +11,4 @@ Onde está o trabalho hoje (levantamento de 03/12): Texto do Lote 1. Falta arte 
 
 - 06/12 · Claude · v3 no modelo novo (v3_*.jpg, v3_legenda.txt), feita a partir da copy aprovada. Originais preservados.
 - 06/12 14:48 · Fernando aprovou a v3 (arte e legenda), inclusive os 23 anos no post 01/12.
+- 06/12 16:22 · Decisão de Fernando: fica a versão de 4 slides, sem o trecho da origem (família, escola pública). Esperar a repercussão da Casa Amarela antes de abrir mais a história pessoal.
