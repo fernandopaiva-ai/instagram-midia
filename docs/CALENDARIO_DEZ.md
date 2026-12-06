@@ -66,11 +66,11 @@ Antes de publicar, a IA da Meta refaz a abertura de cada corte: no Trial do "99%
 |---|---|
 | 09 qua | 04 Um homem com uma máquina |
 | 12 sáb | 07 Não é discussão financeira |
-| 16 qua | 19h | 06 Repatriar o pernambucano |
-| 19 sáb | 19h | 05 Curso perecível |
-| 23 qua | 19h | 01 Pescar no aquário do vizinho |
-| 26 sáb | 19h | 02 Hora de voo |
-| 30 qua | 19h | 08 Se não desenhar, alguém desenha (refeito) |
+| 16 qua | 06 Repatriar o pernambucano |
+| 19 sáb | 05 Curso perecível |
+| 23 qua | 01 Pescar no aquário do vizinho |
+| 26 sáb | 02 Hora de voo |
+| 30 qua | 08 Se não desenhar, alguém desenha (refeito) |
 
 ## Stories | decisão de Fernando, 06/12 17:42
 - Todo dia: Story repostando o post do feed, programado pela IA da Meta junto com o post.
