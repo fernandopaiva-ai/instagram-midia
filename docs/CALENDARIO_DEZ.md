@@ -20,7 +20,8 @@ Versão 1 | 06/12/2026 | Gestão e curadoria: Claude. Substitui docs/AGENDA.md.
 ## Feed
 | Data | Linha | Tema | Origem | Situação | Produção |
 |---|---|---|---|---|---|
-| 06 dom | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3 | pronto | Claude |
+| 06 dom 12h | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3 | pronto, publica às 12h | Claude |
+| 06 dom 19h | IA | Você deixaria um bot comprar por você? (Global Payments, Agentic Commerce Report 2026) | programado no app pela IA da Meta | programado; conferir o dado de 59% | IA da Meta |
 | 07 seg | IA | Duda, a IA que atende os leads | pasta 06/12 | converter ao modelo novo | Claude |
 | 08 ter | R | Como eu entrevisto executivos hoje | pasta 08/12 | converter | Claude |
 | 09 qua | H | 22 anos, 11 pessoas mais velhas | pasta 01/12 | converter e corrigir "fui promovido" | Claude |
@@ -48,7 +49,7 @@ Versão 1 | 06/12/2026 | Gestão e curadoria: Claude. Substitui docs/AGENDA.md.
 | 31 qui | R | Antes de abrir uma vaga no próximo ano | pasta 31/12 | converter | GPT |
 
 Saem: Adobe par T (11/12), terceiro post sobre o tema; IA sugere ao SDR (22/12), já publicado em 05/12.
-A definir: o post já agendado pela IA da Meta (data e tema a informar), que entra no lugar do dia correspondente.
+Post programado pela IA da Meta: 06/12 às 19h, carrossel sobre compra por agentes de IA.
 
 ## Reels (complementares, 19h30)
 Antes de publicar, a IA da Meta refaz a abertura de cada corte: no Trial do "99%", 65% pularam nos 3 primeiros segundos.
