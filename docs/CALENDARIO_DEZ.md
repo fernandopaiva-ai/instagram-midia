@@ -23,16 +23,16 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 
 | Data | Hora | Linha | Tema | Arquivos | Situação | Produção |
 |---|---|---|---|---|---|---|
-| 06 dom | 19h | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3_* | aprovado | Claude |
+| 06 dom | 19h | H | Casa Amarela, a loja que quebrou | pasta 07/12, v3_* | aprovado; Claude publica | Claude |
 | 07 seg | 8h | IA | Você deixaria um bot comprar por você? | pasta 06/12 global-payments, 01 a 07 + legenda_v2 | aprovado | IA da Meta |
-| 07 seg | 19h | IA | Duda, a IA que atende os leads | pasta 06/12 duda, v3_* | aprovado; logo Audens pela IA da Meta | Claude e IA da Meta |
-| 08 ter | 19h | R | Entrevista fora do roteiro | pasta 08/12, v3_* | aprovado | Claude |
-| 09 qua | 8h | R | 90 dias do diretor novo (teste LinkedIn para Instagram) | pasta 09/12 90-dias, v3_* | aprovado | Claude |
-| 09 qua | 19h | H | 11 pessoas mais experientes do que eu | pasta 01/12, v3_* | aprovado | Claude |
-| 10 qui | 19h | IA | A IA cobra o meu time antes de eu chegar | pasta 09/12, v3_* | aprovado; logo Audens pela IA da Meta | Claude e IA da Meta |
-| 11 sex | 19h | R | Defina o problema antes do perfil (imagem única) | pasta 13/12, v3_01 | aprovado | Claude |
-| 12 sáb | 19h | K | Conte o resultado e o caminho (imagem única) | pasta 05/12, v3_01 | aprovado | Claude |
-| 13 dom | 19h | R | Executivo bom, empresa boa, contratação errada | pasta 17/12, v3_* | aprovado | Claude |
+| 07 seg | 19h | IA | Duda, a IA que atende os leads | pasta 06/12 duda, v3_* | aprovado; logo e programação pela IA da Meta | Claude e IA da Meta |
+| 08 ter | 19h | R | Entrevista fora do roteiro | pasta 08/12, v3_* | aprovado; IA da Meta programa no app | Claude |
+| 09 qua | 8h | R | 90 dias do diretor novo (teste LinkedIn para Instagram) | pasta 09/12 90-dias, v3_* | aprovado; IA da Meta programa no app | Claude |
+| 09 qua | 19h | H | 11 pessoas mais experientes do que eu | pasta 01/12, v3_* | aprovado; IA da Meta programa no app | Claude |
+| 10 qui | 19h | IA | A IA cobra o meu time antes de eu chegar | pasta 09/12, v3_* | aprovado; logo e programação pela IA da Meta | Claude e IA da Meta |
+| 11 sex | 19h | R | Defina o problema antes do perfil (imagem única) | pasta 13/12, v3_01 | aprovado; IA da Meta programa no app | Claude |
+| 12 sáb | 19h | K | Conte o resultado e o caminho (imagem única) | pasta 05/12, v3_01 | aprovado; IA da Meta programa no app | Claude |
+| 13 dom | 19h | R | Executivo bom, empresa boa, contratação errada | pasta 17/12, v3_* | aprovado; IA da Meta programa no app | Claude |
 | 14 seg | 19h | H | A startup que o conselho mandou parar | pasta 14/12 | copy v2 pronta, falta arte | GPT |
 | 15 ter | 19h | R | Implantar não é gerir | pasta 16/12 | converter | GPT |
 | 16 qua | 19h | H | Decisões certas tomadas tarde | pasta 10/12 | converter | GPT |
