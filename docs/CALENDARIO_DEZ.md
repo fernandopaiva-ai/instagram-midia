@@ -32,24 +32,24 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 | 11 sex | 19h | R | Defina o problema antes do perfil (imagem única) | pasta 13/12, v3_01 | pronto, aguarda aprovação | Claude |
 | 12 sáb | 19h | K | Conte o resultado e o caminho (imagem única) | pasta 05/12, v3_01 | pronto, aguarda aprovação | Claude |
 | 13 dom | 19h | R | Executivo bom, empresa boa, contratação errada | pasta 17/12, v3_* | pronto, aguarda aprovação | Claude |
-| 14 seg | H | A startup que o conselho mandou parar | pasta 14/12 | copy v2 pronta, falta arte | GPT |
-| 15 ter | R | Implantar não é gerir | pasta 16/12 | converter | GPT |
-| 16 qua | H | Decisões certas tomadas tarde | pasta 10/12 | converter | GPT |
-| 17 qui | K | Potencial é aposta, resultado é evidência | pasta 19/12 | converter | GPT |
-| 18 sex | C | Microsoft | pasta 18/12 | converter; notícia de out/2025 | GPT |
-| 19 sáb | H | Contratar acima do nível da estrutura | pasta 15/12 | converter | GPT |
-| 20 dom | R | Contribuição individual no resultado coletivo | pasta 23/12 | converter | GPT |
-| 21 seg | H | Escola pública | pasta 21/12 | sem texto, depende de Fernando | GPT |
-| 22 ter | IA | Aplicação real de IA | pasta 30/12 | sem texto | GPT |
-| 23 qua | K | Quanto mais alto, menos é sobre salário | pasta 12/12 | converter | GPT |
-| 24 qui | IA | Natal | pasta 24/12 | sem texto | GPT |
-| 25 sex | H | História real | pasta 20/12 | sem texto, depende de Fernando | GPT |
-| 26 sáb | K | Se você não desenha sua carreira | pasta 26/12 | converter | GPT |
-| 27 dom | Livro | O livro que eu apliquei | pasta 27/12 | sem texto, depende de Fernando | GPT |
-| 28 seg | H | Fundação da Audens em 2015, na sala 2x2 | pasta 28/12 | história contada em 05/12, falta copy | Claude e GPT |
-| 29 ter | R | Por que cada mudança de empresa aconteceu | pasta 29/12 | converter | GPT |
-| 30 qua | C | Notícia nova sobre a cadeira do topo | nova | substitui o 2º Microsoft (notícia antiga) | IA da Meta e GPT |
-| 31 qui | R | Antes de abrir uma vaga no próximo ano | pasta 31/12 | converter | GPT |
+| 14 seg | 19h | H | A startup que o conselho mandou parar | pasta 14/12 | copy v2 pronta, falta arte | GPT |
+| 15 ter | 19h | R | Implantar não é gerir | pasta 16/12 | converter | GPT |
+| 16 qua | 19h | H | Decisões certas tomadas tarde | pasta 10/12 | converter | GPT |
+| 17 qui | 19h | K | Potencial é aposta, resultado é evidência | pasta 19/12 | converter | GPT |
+| 18 sex | 19h | C | Microsoft | pasta 18/12 | converter; notícia de out/2025 | GPT |
+| 19 sáb | 19h | H | Contratar acima do nível da estrutura | pasta 15/12 | converter | GPT |
+| 20 dom | 19h | R | Contribuição individual no resultado coletivo | pasta 23/12 | converter | GPT |
+| 21 seg | 19h | H | Escola pública | pasta 21/12 | sem texto, depende de Fernando | GPT |
+| 22 ter | 19h | IA | Aplicação real de IA | pasta 30/12 | sem texto | GPT |
+| 23 qua | 19h | K | Quanto mais alto, menos é sobre salário | pasta 12/12 | converter | GPT |
+| 24 qui | 19h | IA | Natal | pasta 24/12 | sem texto | GPT |
+| 25 sex | 19h | H | História real | pasta 20/12 | sem texto, depende de Fernando | GPT |
+| 26 sáb | 19h | K | Se você não desenha sua carreira | pasta 26/12 | converter | GPT |
+| 27 dom | 19h | Livro | O livro que eu apliquei | pasta 27/12 | sem texto, depende de Fernando | GPT |
+| 28 seg | 19h | H | Fundação da Audens em 2015, na sala 2x2 | pasta 28/12 | história contada em 05/12, falta copy | Claude e GPT |
+| 29 ter | 19h | R | Por que cada mudança de empresa aconteceu | pasta 29/12 | converter | GPT |
+| 30 qua | 19h | C | Notícia nova sobre a cadeira do topo | nova | substitui o 2º Microsoft (notícia antiga) | IA da Meta e GPT |
+| 31 qui | 19h | R | Antes de abrir uma vaga no próximo ano | pasta 31/12 | converter | GPT |
 
 Saem: Adobe par T (11/12), terceiro post sobre o tema; IA sugere ao SDR (22/12), já publicado em 05/12.
 Post programado pela IA da Meta: 06/12 às 19h, carrossel sobre compra por agentes de IA.
@@ -60,11 +60,11 @@ Antes de publicar, a IA da Meta refaz a abertura de cada corte: no Trial do "99%
 |---|---|
 | 09 qua | 04 Um homem com uma máquina |
 | 12 sáb | 07 Não é discussão financeira |
-| 16 qua | 06 Repatriar o pernambucano |
-| 19 sáb | 05 Curso perecível |
-| 23 qua | 01 Pescar no aquário do vizinho |
-| 26 sáb | 02 Hora de voo |
-| 30 qua | 08 Se não desenhar, alguém desenha (refeito) |
+| 16 qua | 19h | 06 Repatriar o pernambucano |
+| 19 sáb | 19h | 05 Curso perecível |
+| 23 qua | 19h | 01 Pescar no aquário do vizinho |
+| 26 sáb | 19h | 02 Hora de voo |
+| 30 qua | 19h | 08 Se não desenhar, alguém desenha (refeito) |
 
 ## Stories
 - 08, 15 e 22/12: link do diagnóstico, postados por Fernando no app (a conexão não põe link).
