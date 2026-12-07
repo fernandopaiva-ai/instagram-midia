@@ -9,4 +9,4 @@
 
 Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
 - 04/12 10:23 leitura Trial Reel 08 (17,5h): alcance 2, views 2, tempo médio 11,7s, pulo 50%, interações 0.
-| 02_hora_de_voo_v3.mp4 (edição com abertura nova e legendas animadas) | **publicado** como Trial Reel (MANUAL) em 06/12, 19:20 (media_id 18150721588577335). Legenda da R2. Sincronia conferida nos trechos de rosto (até 0,1 s); trecho 10 a 15 s com outro ângulo não medido. Leitura de 72h em 09/12 a partir de 19:20 |
+| 02_hora_de_voo_v3.mp4 (edição com abertura nova e legendas animadas) | **publicado** como Trial Reel (MANUAL) em 06/12, 19:20 (media_id 18150721588577335, https://www.instagram.com/reel/Dgn6iISuXeK/). Legenda da R2. Sincronia conferida nos trechos de rosto (até 0,1 s); trecho 10 a 15 s com outro ângulo não medido. Leitura de 72h em 09/12 a partir de 19:20 |
