@@ -10,9 +10,11 @@
 Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
 - 04/12 10:23 leitura Trial Reel 08 (17,5h): alcance 2, views 2, tempo médio 11,7s, pulo 50%, interações 0.
 | 02_hora_de_voo_v3.mp4 (edição com abertura nova e legendas animadas) | **publicado** como Trial Reel (MANUAL) em 06/12, 19:20 (media_id 18150721588577335, https://www.instagram.com/reel/Dgn6iISuXeK/). Legenda da R2. Sincronia conferida nos trechos de rosto (até 0,1 s); trecho 10 a 15 s com outro ângulo não medido. Leitura de 72h em 09/12 a partir de 19:20 |
-| 09_cadeira_mal_desenhada_v1.mp4 (corte novo de Fernando) | **publicado** como Trial Reel (MANUAL) em 08/12, 00:43 (media_id 17909084046354236), sem collab. Legenda escrita a partir da fala, aprovada por Fernando às 00:43. Sincronia não conferida (corte sem original para comparar). |
+| 09_cadeira_mal_desenhada_v1.mp4 (corte novo de Fernando) | publicado como Trial em 08/12 00:43 e **apagado por Fernando em 08/12 ~01:00** para republicar com capa e collab. Legenda escrita a partir da fala, aprovada por Fernando às 00:43. Sincronia não conferida (corte sem original para comparar). |
 
 ## Capas (08/12)
 - capas/capa_cadeira.jpg e capas/capa_hora_de_voo.jpg — 1080x1920, modelo v3, texto dentro do recorte 3:4 da grade (y 240–1680). Aguardando aprovação.
 - A conexão (Windsor) só aceita capa no momento da publicação (cover_url). Os dois trials já no ar não têm a capa trocada pela conexão.
 - Regra daqui pra frente: todo reel sai com cover_url.
+- 08/12 01:05: capa nova da Cadeira = print da abertura (3,0 s) com as legendas do vídeo. capa_cadeira_abertura.jpg tem o "?" do título removido; capa_cadeira_abertura_original.jpg é o print sem retoque. Legenda aprovada salva em capas/legenda_cadeira.txt.
+- Collab em Reel: a conexão (create_video_post) NÃO tem campo de colaborador (só foto e carrossel, até 3). Reel com collab sai pelo app.
