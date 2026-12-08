@@ -18,7 +18,7 @@ h1{{font-family:PF;font-weight:600;font-size:{sys.argv[1] if len(sys.argv)>1 els
 <div class="wrap"><div class="lab">{lab}</div><h1>{t}</h1><div class="rule"></div><div class="s">{s}</div></div>
 <div class="sig">@fernando_paiva</div>
 <script>var w=document.querySelector("h1"),r=document.querySelector(".rule"),rg=document.createRange();rg.selectNodeContents(w);var m=0;for(const c of rg.getClientRects())m=Math.max(m,c.right-w.getBoundingClientRect().left);r.style.width=m+"px"</script></body></html>'''
-jobs=[('capa_cadeira','face_c.png','Governança','Um bom executivo numa cadeira mal desenhada?','O que acontece quando a empresa não está pronta para ele.'),
+jobs=[('capa_cadeira','face_c.png','Governança','Um bom executivo numa cadeira mal desenhada','O que acontece quando a empresa não está pronta para ele.'),
       ('capa_hora_de_voo','face_h.png','Hora de voo','Por que o melhor técnico vira um péssimo gestor?','Liderança precisa ser formada.')]
 for n,img,l,t,s in jobs:
     p=f'/tmp/capa/{n}.html'; open(p,'w').write(html(f'file:///tmp/capa/{img}',l,t,s))
