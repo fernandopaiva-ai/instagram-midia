@@ -18,3 +18,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
 - Regra daqui pra frente: todo reel sai com cover_url.
 - 08/12 01:05: capa nova da Cadeira = print da abertura (3,0 s) com as legendas do vídeo. capa_cadeira_abertura.jpg tem o "?" do título removido; capa_cadeira_abertura_original.jpg é o print sem retoque. Legenda aprovada salva em capas/legenda_cadeira.txt.
 - Collab em Reel: a conexão (create_video_post) NÃO tem campo de colaborador (só foto e carrossel, até 3). Reel com collab sai pelo app.
+- 08/12 01:07: Cadeira **republicado** como Trial Reel (MANUAL), media_id 17909258181352768, capa capa_cadeira_abertura.jpg (cover_url), legenda aprovada, sem collab. Se for liberado para o feed, Fernando marca @audensedu e Ciro pelo app.
