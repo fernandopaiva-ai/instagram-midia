@@ -23,3 +23,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
 - 08/12 17:43: teste das 17:29 apagado por Fernando (capa com olhos fechados). Cadeira v2 republicado como Trial Reel (MANUAL), media_id 17916510018580909, capa capas/capa_cadeira_v2.jpg (quadro de 1,6 s). Regra nova: abrir e olhar a capa antes de publicar.
 - 10/12 08:50: Gente boa muda o negócio (v6, Audens Podcast com Victor Carvalheira) publicado como Trial Reel (MANUAL), media_id 17978604723177482, capa capas/capa_gente_boa_muda_o_negocio.jpg, legenda em capas/legenda_gente_boa.txt. Sincronia não conferida (sem original). Feed depois: collab @audensedu + Victor pelo app.
 - 10/12 12:20: 2º teste (capa Victor) recusado 2x pelo Instagram (container ERROR); suspeita: capa ainda não publicada no Pages.
+- 10/12 12:27: v7 = v6 re-encodado sem mudança de conteúdo (cor bt709 marcada, nível 4.2, faststart), para tentar o 2º teste com a capa do Victor.
