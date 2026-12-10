@@ -25,3 +25,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
 - 10/12 12:20: 2º teste (capa Victor) recusado 2x pelo Instagram (container ERROR); suspeita: capa ainda não publicada no Pages.
 - 10/12 12:27: v7 = v6 re-encodado sem mudança de conteúdo (cor bt709 marcada, nível 4.2, faststart), para tentar o 2º teste com a capa do Victor.
 - 10/12 12:33: 4ª tentativa (v7 + capa Victor) também recusada (container ERROR). Capa e vídeo conferidos no Pages e no formato. Hipótese não confirmada: Instagram recusa o mesmo vídeo enquanto o 1º teste (17978604723177482) está no ar.
+- 10/12 17:31: 2º teste publicado: Gente boa v7 (mesmo conteúdo do v6) + capa capa_gente_boa_victor.jpg, Trial (MANUAL), media_id 17924502717460789. A tese de 'vídeo duplicado' caiu: o mesmo arquivo recusado às 12h passou às 17h31 com o 1º no ar. A/B de capa: 17978604723177482 (capa Fernando) x 17924502717460789 (capa Victor).
