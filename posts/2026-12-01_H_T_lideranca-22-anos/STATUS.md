@@ -17,3 +17,4 @@ Onde está o trabalho hoje (levantamento de 03/12): Correção não feita: monta
 - 12/12 · Claude · v5 atualizada a pedido de Fernando: emojis removidos (slide 1 👉 e slide 8 👇; slide 1 termina em 'comete.'). Falta trocar a foto do slide 1.
 - 12/12 · Claude · slide 1 com foto nova (t07_retrato_fernando_meiocorpo.jpg, do repositório do quiz), a pedido de Fernando.
 - 12/12 · Claude · slide 1 trocado para foto real (t07_hoje_formacao.jpg, palco, camiseta preta), escolha de Fernando. O retrato de camisa azul era gerado por IA e saiu.
+- 12/12 14:55 · Fernando aprovou v5 (8 slides) + v5_legenda.txt para publicar hoje às 19h (Claude publica via Windsor).
