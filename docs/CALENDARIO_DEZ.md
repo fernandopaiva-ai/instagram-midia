@@ -38,7 +38,7 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 | 16 qua | 19h | H | Decisões certas tomadas tarde | pasta 10/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
 | 17 qui | 19h | K | Potencial é aposta, resultado é evidência | pasta 19/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
 | 18 sex | 19h | C | Notícia nova sobre a cadeira do topo | nova | IA da Meta acha a notícia; Claude escreve e confere | IA da Meta e Claude |
-| 19 sáb | 19h | H | Contratar acima do nível da estrutura | pasta 15/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
+| 19 sáb | 19h | H | (vago) Contratar acima do nível da estrutura DESCARTADO em 12/12: história não verdadeira | pasta 15/12 | descartado por Fernando | Claude repõe |
 | 20 dom | 19h | R | Contribuição individual no resultado coletivo | pasta 23/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
 | 21 seg | 19h | H | Substitui escola pública (adiada por decisão de Fernando) | a definir; candidato ep06 do LinkedIn | Claude escolhe e escreve | Claude |
 | 22 ter | 19h | IA | Aplicação real de IA | pasta 30/12 | depende do relato de Fernando | GPT |
