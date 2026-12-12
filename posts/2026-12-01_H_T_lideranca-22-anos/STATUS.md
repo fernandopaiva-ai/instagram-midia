@@ -16,3 +16,4 @@ Onde está o trabalho hoje (levantamento de 03/12): Correção não feita: monta
 - 12/12 · Claude · v5 = carrossel estilo tweet enviado por Fernando (zip), ajustado: @paiva → @fernando_paiva em todos os slides, selo azul removido, slide 2 \"Dois anos antes\" → \"Meses antes\" (loja quebrou ~2007, Rapidão fim de 2007). Substitui a v3. Legenda a definir.
 - 12/12 · Claude · v5 atualizada a pedido de Fernando: emojis removidos (slide 1 👉 e slide 8 👇; slide 1 termina em 'comete.'). Falta trocar a foto do slide 1.
 - 12/12 · Claude · slide 1 com foto nova (t07_retrato_fernando_meiocorpo.jpg, do repositório do quiz), a pedido de Fernando.
+- 12/12 · Claude · slide 1 trocado para foto real (t07_hoje_formacao.jpg, palco, camiseta preta), escolha de Fernando. O retrato de camisa azul era gerado por IA e saiu.
