@@ -32,6 +32,7 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 | 10 qui | 19h | IA | A IA cobra o meu time antes de eu chegar | pasta 09/12, v3_* | aprovado; logo e programação pela IA da Meta | Claude e IA da Meta |
 | 11 sex | 19h | R | Defina o problema antes do perfil (imagem única) | pasta 13/12, v3_01 | aprovado; IA da Meta programa no app | Claude |
 | 12 sáb | 19h | K | Conte o resultado e o caminho (imagem única) | pasta 05/12, v3_01 | aprovado; IA da Meta programa no app | Claude |
+| 12 sáb | 19h01 | H | Aos 23 anos me deram 11 pessoas (carrossel estilo tweet, v5) | pasta 01/12, v5_01 a v5_08 | **publicado**, media_id 18136025062744709 | Claude |
 | 13 dom | 19h | R | Executivo bom, empresa boa, contratação errada | pasta 17/12, v3_* | aprovado; IA da Meta programa no app | Claude |
 | 14 seg | 19h | H | A startup que o conselho mandou parar | pasta 14/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
 | 15 ter | 19h | R | Implantar não é gerir | pasta 16/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |

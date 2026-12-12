@@ -18,3 +18,4 @@ Onde está o trabalho hoje (levantamento de 03/12): Correção não feita: monta
 - 12/12 · Claude · slide 1 com foto nova (t07_retrato_fernando_meiocorpo.jpg, do repositório do quiz), a pedido de Fernando.
 - 12/12 · Claude · slide 1 trocado para foto real (t07_hoje_formacao.jpg, palco, camiseta preta), escolha de Fernando. O retrato de camisa azul era gerado por IA e saiu.
 - 12/12 14:55 · Fernando aprovou v5 (8 slides) + v5_legenda.txt para publicar hoje às 19h (Claude publica via Windsor).
+- 12/12 19:01 · publicado (carrossel v5, 8 slides, v5_legenda.txt), media_id 18136025062744709.
