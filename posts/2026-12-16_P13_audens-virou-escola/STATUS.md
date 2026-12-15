@@ -1,0 +1,1 @@
+AGUARDANDO APROVAÇÃO de imagem e legenda (Fernando). Ajustes: @paiva→@fernando_paiva, emojis removidos, ponto final no slide 1, 'a gente via gente com muito potencial'→'a gente via muita gente com potencial', linha Siga.
