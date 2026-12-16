@@ -41,4 +41,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
   - 15 Envelhecer com a marca (Victor): 18143427433647660 · https://www.instagram.com/reel/DhAwcyNRKB9/ — legenda queimada repete "com com" (gagueira transcrita).
   - 16 Pessoas certas (Nicole): 18000941016066657 · https://www.instagram.com/reel/DhAwkfiPv03/
   - 17 Medo de quebrar (Boris): 18133332355919069 · https://www.instagram.com/reel/DhAwr8WIc3p/
-  - Capas 13, 14, 16 e 17 com rosto do Fernando; 15 também (Fernando). Para o feed: marcações @audensedu + convidado (handles de Nicole e Boris ainda não confirmados).
+  - Capas 13, 14, 16 e 17 com rosto do Fernando; 15 com o Victor (camisa rosa). Para o feed: marcações @audensedu + convidado (handles de Nicole e Boris ainda não confirmados).
