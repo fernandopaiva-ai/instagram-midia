@@ -42,3 +42,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
   - 16 Pessoas certas (Nicole): 18000941016066657 · https://www.instagram.com/reel/DhAwkfiPv03/
   - 17 Medo de quebrar (Boris): 18133332355919069 · https://www.instagram.com/reel/DhAwr8WIc3p/
   - Capas 13, 14, 16 e 17 com rosto do Fernando; 15 com o Victor (camisa rosa). Para o feed: marcações @audensedu + convidado (handles de Nicole e Boris ainda não confirmados).
+- 16/12 18:09: Medo de quebrar **v2** (Boris, commit 5cf0d95) publicado NO FEED (reel normal), media_id 18078431126765237 · https://www.instagram.com/reel/DhBiNsLByad/ · capa capa_medo_de_quebrar_v2.jpg (igual à v1), legenda v2 com a correção "ex-presidente", marcação @audensedu (user_tag; collab em reel só pelo app). Fala conferida por OCR: mesma da v1, abre com o Boris. Trial 18133332355919069 (v1) continua no ar. Lote v2 dos cortes 13–16 ainda não conferido.
