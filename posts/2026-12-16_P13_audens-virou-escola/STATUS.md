@@ -1,1 +1,2 @@
 APROVADO por Fernando 15/12 23h29 (imagem e legenda). Agendado: 16/12 08h00, carrossel com collab @audensedu. Commit aprovado: d98269a.
+PUBLICADO 16/12 08h04 (11:04 UTC). media_id 18037952588675864 · https://www.instagram.com/p/DhAc_7nDtrV/ · carrossel 5 slides (JPEG convertidos dos PNG aprovados, sem mudança de conteúdo) · collab @audensedu (convite pendente de aceite) · legenda conferida igual à aprovada.

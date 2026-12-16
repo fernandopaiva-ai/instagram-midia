@@ -37,7 +37,8 @@ Horário padrão: 19h. Exceção: Global Payments às 8h (decisão de Fernando, 
 | 13 dom | 19h | R | Executivo bom, empresa boa, contratação errada | pasta 17/12, v3_* | aprovado; IA da Meta programa no app | Claude |
 | 14 seg | 19h | H | A startup que o conselho mandou parar | pasta 14/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
 | 15 ter | 19h | R | Implantar não é gerir | pasta 16/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
-| 16 qua | 19h | H | Decisões certas tomadas tarde | pasta 10/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
+| 16 qua | 08h04 | H | Como a Audens virou escola (P13, carrossel tweet, collab @audensedu) | posts/2026-12-16_P13_audens-virou-escola | PUBLICADO · 18037952588675864 | Claude |
+| 16 qua | 19h | H | Decisões certas tomadas tarde | pasta 10/12 | substituir pelo P08 do lote 15/12 (mesma tese); aguarda Fernando | Claude |
 | 17 qui | 19h | K | Potencial é aposta, resultado é evidência | pasta 19/12 | v3 pronta, aguarda aprovação até 12/12 | Claude |
 | 18 sex | 19h | C | Notícia nova sobre a cadeira do topo | nova | IA da Meta acha a notícia; Claude escreve e confere | IA da Meta e Claude |
 | 19 sáb | 19h | H | (vago) Contratar acima do nível da estrutura DESCARTADO em 12/12: história não verdadeira | pasta 15/12 | descartado por Fernando | Claude repõe |
