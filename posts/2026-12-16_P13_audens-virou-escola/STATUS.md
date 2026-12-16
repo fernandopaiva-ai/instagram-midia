@@ -1,1 +1,1 @@
-AGUARDANDO APROVAÇÃO de imagem e legenda (Fernando). Ajustes: @paiva→@fernando_paiva, emojis removidos, ponto final no slide 1, 'a gente via gente com muito potencial'→'a gente via muita gente com potencial', linha Siga.
+APROVADO por Fernando 15/12 23h29 (imagem e legenda). Agendado: 16/12 08h00, carrossel com collab @audensedu. Commit aprovado: d98269a.
