@@ -35,3 +35,10 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
 - 13/12 08:01: Recomeçar depois de quebrar publicado NO FEED (reel normal), media_id 18477898372138416, legenda corrigida, marcações @audensedu e @arnaldoxavier1. Collab: Fernando adiciona pelo app.
 - 14/12 07:25: Repatriar o pernambucano (v2) publicado NO FEED (reel normal), media_id 18112933724628887, capa e legenda aprovadas em 12/12, sem marcação (Fernando faz a marcação/collab com @audensedu pelo app). Trial 18104492909658739 continua no ar.
 - 14/12 07:33: Fernando apagou o Repatriar do feed (18112933724628887) por causa do 'repatrio novamente' na fala. Pescar no aquário do vizinho (v2) publicado NO FEED (reel normal), media_id 18659932093060457, capa e legenda aprovadas em 12/12, sem marcação (Fernando marca @audensedu pelo app). Trial 17914652919405236 continua no ar.
+- 16/12 10:52–10:56: 5 cortes do lote 13–17 (commit 443b8cf do editor) publicados como Trial Reel (MANUAL), com capa (cover_url) e legenda do editor. Checagem: specs 1080x1920 H.264/AAC, 36–45 s; legendas conferidas contra as legendas queimadas (OCR); fatos na web. Correções antes de subir: 16 (Nicole) — a recuperação judicial do EAS foi pedida em 30/01/2020, depois da posse dela em 2019 (a legenda dizia o contrário); 17 (Boris) — "fundador" trocado por "ex-presidente" (fonte Oaklins). Sincronia não conferida (sem original).
+  - 13 Recrutar o melhor time (Arnaldo): 17900118237427219 · https://www.instagram.com/reel/DhAwNMxuhqw/
+  - 14 Time tirado da companhia (Arnaldo): 17918496483287545 · https://www.instagram.com/reel/DhAwVdqxFeJ/
+  - 15 Envelhecer com a marca (Victor): 18143427433647660 · https://www.instagram.com/reel/DhAwcyNRKB9/ — legenda queimada repete "com com" (gagueira transcrita).
+  - 16 Pessoas certas (Nicole): 18000941016066657 · https://www.instagram.com/reel/DhAwkfiPv03/
+  - 17 Medo de quebrar (Boris): 18133332355919069 · https://www.instagram.com/reel/DhAwr8WIc3p/
+  - Capas 13, 14, 16 e 17 com rosto do Fernando; 15 também (Fernando). Para o feed: marcações @audensedu + convidado (handles de Nicole e Boris ainda não confirmados).
