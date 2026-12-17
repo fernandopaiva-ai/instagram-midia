@@ -88,12 +88,12 @@ Fonte: Windsor (mídias de 01 a 17/12, lidas 17/12 15:50) × STATUS.md × transf
 
 | Data | Peça | Situação | Ação |
 |---|---|---|---|
-| 17 qui 19h | Executivo bom, empresa boa (pasta 17/12 v3) | aprovado 06/12 | PUBLICAR |
-| 18 sex | P09 Empresa familiar | lote tweet, corrigir | AJUSTAR → aprovar |
-| 19 sáb | A IA cobra o meu time (pasta 09/12 v3) | aprovado 06/12; logo combinado não entrou | PUBLICAR (ou com logo) |
+| 17 qui 19h32 | Executivo bom, empresa boa (modelo tweet, tw_*) | PUBLICADO 18023877002957528 | — |
+| 18 sex 19h | P09 Empresa familiar (posts/2026-12-18_P09_empresa-familiar, legenda_v2) | aprovado 17/12 19:31 | AGENDADO |
+| 19 sáb 19h | A IA cobra o meu time (modelo tweet, tw_*) | aprovado 17/12 19:31 | AGENDADO |
 | 20 dom | P07 Vendedor promovido a gerente | lote tweet | AJUSTAR → aprovar |
 | 21 seg | Índico (pasta 14/12 v3, 7 slides) | aguarda aprovação | APROVAR |
-| 22 ter | Defina o problema antes do perfil (pasta 13/12) | aprovado 06/12 | PUBLICAR |
+| 22 ter 19h | Defina o problema antes do perfil (modelo tweet, tw_*, sem foto) | aprovado 17/12 19:31 | AGENDADO |
 | 23 qua | P12 Escolha o chefe | lote tweet; substitui "salário" (12/12), mesma tese | AJUSTAR → aprovar |
 | 24 qui | (vago) Conte o resultado e o caminho reprovado por Fernando em 17/12 | — | repor do estoque |
 | 25 sex | P11 Agenda do líder | lote tweet | AJUSTAR → aprovar |

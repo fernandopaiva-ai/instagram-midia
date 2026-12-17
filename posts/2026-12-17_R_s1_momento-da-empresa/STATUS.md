@@ -15,3 +15,4 @@ Onde está o trabalho hoje (levantamento de 03/12): Originais não localizados. 
 - 17/12 · Claude · versão no modelo tweet (tw_01 a tw_05, tw_legenda.txt) a pedido de Fernando ('o design precisa ficar no último modelo'). Fotos reais confirmadas por Fernando em 15/12. v3 preservada. Aguarda aprovação.
 - 17/12 · Claude · foto da capa trocada pela escolha de Fernando (post 17/12: palco com telão; post 22/12: letreiro Audens). Copy aprovada por Fernando 17/12 16:17.
 - 17/12 19:31 · Fernando aprovou explicitamente arte e legenda ("Aprovado!!") e pediu publicar o de 17/12 agora.
+- 17/12 19:32 · PUBLICADO media_id 18023877002957528 · https://www.instagram.com/p/DhEQg9ZDKRm/ · carrossel tw_01–05, legenda tw_legenda.txt.
