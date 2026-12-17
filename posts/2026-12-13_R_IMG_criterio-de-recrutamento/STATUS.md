@@ -13,3 +13,4 @@ Onde está o trabalho hoje (levantamento de 03/12): E-IG2, grupo de domingo. Tex
 - 06/12 14:48 · Fernando aprovou a v3 (arte e legenda), inclusive os 23 anos no post 01/12.
 - 17/12 · Claude · ponto final na linha Siga da v3_legenda (única mudança).
 - 17/12 · Claude · versão no modelo tweet (tw_01 a tw_05, tw_legenda.txt) a pedido de Fernando ('o design precisa ficar no último modelo'). Fotos reais confirmadas por Fernando em 15/12. v3 preservada. Aguarda aprovação.
+- 17/12 · Claude · foto da capa trocada pela escolha de Fernando (post 17/12: palco com telão; post 22/12: letreiro Audens). Copy aprovada por Fernando 17/12 16:17.

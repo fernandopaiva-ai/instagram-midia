@@ -13,3 +13,4 @@ Onde está o trabalho hoje (levantamento de 03/12): Legenda com a rotina real da
 - 06/12 14:48 · Fernando aprovou a v3 (arte e legenda), inclusive os 23 anos no post 01/12.
 - 06/12 15:54 · Decisão de Fernando: a IA da Meta coloca a logo da Audens no alto da capa. Versão com logo sobe como v4_*.
 - 17/12 · Claude · versão no modelo tweet (tw_01 a tw_05, tw_legenda.txt) a pedido de Fernando ('o design precisa ficar no último modelo'). Fotos reais confirmadas por Fernando em 15/12. v3 preservada. Aguarda aprovação.
+- 17/12 · Fernando aprovou a copy (16:17) e a foto do telão (16:29).
