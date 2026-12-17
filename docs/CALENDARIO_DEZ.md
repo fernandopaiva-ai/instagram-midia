@@ -94,7 +94,7 @@ Fonte: Windsor (mídias de 01 a 17/12, lidas 17/12 15:50) × STATUS.md × transf
 | 21 seg | Índico (pasta 14/12 v3, 7 slides) | aguarda aprovação | APROVAR |
 | 22 ter | Defina o problema antes do perfil (pasta 13/12) | aprovado 06/12 | PUBLICAR |
 | 23 qua | P12 Escolha o chefe | lote tweet; substitui "salário" (12/12), mesma tese | AJUSTAR → aprovar |
-| 24 qui | Conte o resultado e o caminho (pasta 05/12) | aprovado 06/12 | PUBLICAR |
+| 24 qui | (vago) Conte o resultado e o caminho reprovado por Fernando em 17/12 | — | repor do estoque |
 | 25 sex | P11 Agenda do líder | lote tweet | AJUSTAR → aprovar |
 | 26 sáb | Implantar não é gerir (pasta 16/12 v3) | aguarda aprovação | APROVAR |
 | 27 dom | P08 Demitir tarde | lote tweet; substitui Decisões tarde (10/12) e Livro | AJUSTAR → aprovar |

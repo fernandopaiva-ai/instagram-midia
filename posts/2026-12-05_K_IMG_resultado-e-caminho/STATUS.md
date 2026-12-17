@@ -11,3 +11,4 @@ Onde está o trabalho hoje (levantamento de 03/12): E-IG2, grupo K. Falta tirar 
 
 - 06/12 · Claude · v3 no modelo novo (v3_*.jpg, v3_legenda.txt), feita a partir da copy aprovada. Originais preservados.
 - 06/12 14:48 · Fernando aprovou a v3 (arte e legenda), inclusive os 23 anos no post 01/12.
+- 17/12 · Fernando · 'ficou ruim'. Sai da agenda (24/12 vago).
