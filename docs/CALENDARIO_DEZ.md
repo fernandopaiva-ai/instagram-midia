@@ -79,3 +79,30 @@ Antes de publicar, a IA da Meta refaz a abertura de cada corte: no Trial do "99%
 - Todo dia: Story repostando o post do feed, programado pela IA da Meta junto com o post.
 - Sem link, sem quiz e sem diagnóstico em dezembro. A fase é de autoridade e seguidores: a base hoje é quem já seguia, então nenhuma chamada de venda.
 - A única chamada é o "Siga @fernando_paiva" das legendas.
+
+## Reconciliação e proposta 17/12 (Claude) · aguarda aprovação de Fernando
+Fonte: Windsor (mídias de 01 a 17/12, lidas 17/12 15:50) × STATUS.md × transferência do GPT de 17/12.
+
+**Achado:** quatro peças aprovadas em 06/12 (arte e legenda) para a IA da Meta programar NÃO saíram (não constam no Windsor): A IA cobra o meu time (pasta 09/12), Defina o problema antes do perfil (13/12), Conte o resultado e o caminho (05/12), Executivo bom, empresa boa (17/12). Índico (14/12), Implantar (16/12) e Decisões tarde (10/12) também não saíram. 15/12 ficou sem post no feed. A fila do app não é legível pelo Windsor: confirmar com Fernando antes de publicar.
+
+| Data | Peça | Situação | Ação |
+|---|---|---|---|
+| 17 qui 19h | Executivo bom, empresa boa (pasta 17/12 v3) | aprovado 06/12 | PUBLICAR |
+| 18 sex | P09 Empresa familiar | lote tweet, corrigir | AJUSTAR → aprovar |
+| 19 sáb | A IA cobra o meu time (pasta 09/12 v3) | aprovado 06/12; logo combinado não entrou | PUBLICAR (ou com logo) |
+| 20 dom | P07 Vendedor promovido a gerente | lote tweet | AJUSTAR → aprovar |
+| 21 seg | Índico (pasta 14/12 v3, 7 slides) | aguarda aprovação | APROVAR |
+| 22 ter | Defina o problema antes do perfil (pasta 13/12) | aprovado 06/12 | PUBLICAR |
+| 23 qua | P12 Escolha o chefe | lote tweet; substitui "salário" (12/12), mesma tese | AJUSTAR → aprovar |
+| 24 qui | Conte o resultado e o caminho (pasta 05/12) | aprovado 06/12 | PUBLICAR |
+| 25 sex | P11 Agenda do líder | lote tweet | AJUSTAR → aprovar |
+| 26 sáb | Implantar não é gerir (pasta 16/12 v3) | aguarda aprovação | APROVAR |
+| 27 dom | P08 Demitir tarde | lote tweet; substitui Decisões tarde (10/12) e Livro | AJUSTAR → aprovar |
+| 28 seg | Fundação da Audens | Claude escreve (LinkedIn 22/10 + relato 05/12) | PRODUZIR → aprovar |
+| 29 ter | Por que cada mudança de empresa aconteceu (pasta 29/12) | texto aprovado; arte no modelo antigo | AJUSTAR arte → aprovar |
+| 30 qua | Contribuição individual (pasta 23/12 v3) | aguarda aprovação | APROVAR |
+| 31 qui | Se você não desenha sua carreira (pasta 26/12) | texto aprovado; arte no modelo antigo | AJUSTAR arte → aprovar |
+
+Reservados: Potencial é aposta (19/12; sobrepõe "Conte o resultado"), Antes de abrir uma vaga (31/12; mesma tese de "Defina o problema"), Quanto mais alto, menos é salário (12/12; mesma tese de P12), Decisões certas tomadas tarde (10/12; mesma tese de P08), P01 Casa Amarela (repetida), P04/P05/P06/P10 (dependem de confirmação, janeiro), Autonomia (copy aprovada, sem arte; janeiro).
+Descartados para dezembro: notícias C de 18 e 30/12 (estoque cobre as datas), Natal, Aplicação real de IA e Livro (sem relato), Microsoft (pastas 18/12 e 25/12: notícia de out/2025, não é nova), Duda (copy recusada por Fernando).
+Reels: Pescar (grade 23/12) já saiu no feed em 14/12, sai da grade. Próximos reels no feed escolhidos pelo desempenho dos trials.
