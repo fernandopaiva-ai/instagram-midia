@@ -90,7 +90,7 @@ Fonte: Windsor (mídias de 01 a 17/12, lidas 17/12 15:50) × STATUS.md × transf
 |---|---|---|---|
 | 17 qui 19h32 | Executivo bom, empresa boa (modelo tweet, tw_*) | PUBLICADO 18023877002957528 | — |
 | 18 sex 19h01 | P09 Empresa familiar (posts/2026-12-18_P09_empresa-familiar, legenda_v2) | PUBLICADO 18617731957067917 | — |
-| 19 sáb 19h | A IA cobra o meu time (modelo tweet, tw_*) | aprovado 17/12 19:31 | AGENDADO |
+| 19 sáb 19h01 | A IA cobra o meu time (modelo tweet, tw_*) | PUBLICADO 17969052930251737 | — |
 | 20 dom | P07 Vendedor promovido a gerente | lote tweet | AJUSTAR → aprovar |
 | 21 seg | Índico (pasta 14/12 v3, 7 slides) | aguarda aprovação | APROVAR |
 | 22 ter 19h | Defina o problema antes do perfil (modelo tweet, tw_*, sem foto) | aprovado 17/12 19:31 | AGENDADO |

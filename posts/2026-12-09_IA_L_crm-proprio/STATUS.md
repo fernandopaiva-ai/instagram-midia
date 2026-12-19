@@ -15,3 +15,4 @@ Onde está o trabalho hoje (levantamento de 03/12): Legenda com a rotina real da
 - 17/12 · Claude · versão no modelo tweet (tw_01 a tw_05, tw_legenda.txt) a pedido de Fernando ('o design precisa ficar no último modelo'). Fotos reais confirmadas por Fernando em 15/12. v3 preservada. Aguarda aprovação.
 - 17/12 · Fernando aprovou a copy (16:17) e a foto do telão (16:29).
 - 17/12 19:31 · Fernando aprovou explicitamente arte e legenda ("Aprovado!!") e pediu publicar o de 17/12 agora.
+- 19/12 19:01 · PUBLICADO media_id 17969052930251737 · https://www.instagram.com/p/DhJWjlujgT1/ · tw_01–05.jpg + tw_legenda.txt, conferidos iguais ao commit a2222de.
