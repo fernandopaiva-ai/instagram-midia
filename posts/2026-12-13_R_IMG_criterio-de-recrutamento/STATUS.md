@@ -17,3 +17,4 @@ Onde está o trabalho hoje (levantamento de 03/12): E-IG2, grupo de domingo. Tex
 - 17/12 16:35 · Fernando definiu padrão: foto dele só quando o post fala do negócio dele ou dele. Post sem foto (tw_01 só texto).
 - 17/12 16:47 · Fernando escolheu a opção C para o slide 1. Aguarda o ok final para agendar.
 - 17/12 19:31 · Fernando aprovou explicitamente arte e legenda ("Aprovado!!") e pediu publicar o de 17/12 agora.
+- 22/12 19:01 · PUBLICADO media_id 18157520803550363 · https://www.instagram.com/p/DhRE8wADH-D/ · tw_01–05.jpg + tw_legenda.txt, conferidos iguais ao commit a2222de.

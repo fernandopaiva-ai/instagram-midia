@@ -93,7 +93,7 @@ Fonte: Windsor (mídias de 01 a 17/12, lidas 17/12 15:50) × STATUS.md × transf
 | 19 sáb 19h01 | A IA cobra o meu time (modelo tweet, tw_*) | PUBLICADO 17969052930251737 | — |
 | 20 dom | P07 Vendedor promovido a gerente | lote tweet | AJUSTAR → aprovar |
 | 21 seg | Índico (pasta 14/12 v3, 7 slides) | aguarda aprovação | APROVAR |
-| 22 ter 19h | Defina o problema antes do perfil (modelo tweet, tw_*, sem foto) | aprovado 17/12 19:31 | AGENDADO |
+| 22 ter 19h01 | Defina o problema antes do perfil (modelo tweet, tw_*, sem foto) | PUBLICADO 18157520803550363 | — |
 | 23 qua | P12 Escolha o chefe | lote tweet; substitui "salário" (12/12), mesma tese | AJUSTAR → aprovar |
 | 24 qui | (vago) Conte o resultado e o caminho reprovado por Fernando em 17/12 | — | repor do estoque |
 | 25 sex | P11 Agenda do líder | lote tweet | AJUSTAR → aprovar |
