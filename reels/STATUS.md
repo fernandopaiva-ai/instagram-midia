@@ -52,3 +52,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
   - 20 O chefe mais duro (Nicole): 17958725409344317 · https://www.instagram.com/reel/DhTuLsAhUfg/
   - 21 Eu ia ser só mais um grande (Arnaldo): 18121582931045759 · https://www.instagram.com/reel/DhTuS7XKISG/
   - 22 A melhor decisão da minha vida (Eduardo): 18174730576474056 · https://www.instagram.com/reel/DhTuYm6hs0y/
+- 26/12 02:16 (Recife): 22 A melhor decisão **v2** (Eduardo, commit a2f2483, reenquadrado no Fernando) publicado como Trial Reel (MANUAL), media_id 18057997796819420 · https://www.instagram.com/reel/DhZlIeuqs8w/ · capa v2 (rosto do Fernando, "com Eduardo Gouveia"), legenda corrigida em 23/12 (Cielo 2017–2018). Fala conferida por OCR: igual à v1. Trial v1 18174730576474056 continua no ar (514 alcance em 26/12).
