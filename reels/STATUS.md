@@ -59,3 +59,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
   - 25 Morrendo de medo (Victor): 18107776922383833 · https://www.instagram.com/reel/Dhgr8lShgYM/
   - 26 Um ano chorando toda noite (Eduardo): 18147007897724172 · https://www.instagram.com/reel/DhgsFJDS8-D/
   - 27 O bom filho à casa torna (Fernando, Conexão PE): 18100358093679798 · https://www.instagram.com/reel/DhgsSbuh90j/
+- 28/12 21:11 (Recife): 27 O bom filho à casa torna **v2** (commit 5bfbb3f, cor corrigida pelo Fernando) publicado como Trial Reel (MANUAL), media_id 18020650913987212 · https://www.instagram.com/reel/Dhgwi9Apk6d/ · capa v2, legenda corrigida em 28/12 (1ª pessoa). Duas tentativas antes deram ERROR no Instagram (arquivo recém-commitado; o GitHub Pages ainda não tinha publicado); passou 3 min depois, sem mudar o arquivo. Fala igual à v1. Fernando vai apagar o trial v1 (18100358093679798) no app.
