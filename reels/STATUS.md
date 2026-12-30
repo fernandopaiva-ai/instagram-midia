@@ -62,3 +62,9 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
 - 28/12 21:11 (Recife): 27 O bom filho à casa torna **v2** (commit 5bfbb3f, cor corrigida pelo Fernando) publicado como Trial Reel (MANUAL), media_id 18020650913987212 · https://www.instagram.com/reel/Dhgwi9Apk6d/ · capa v2, legenda corrigida em 28/12 (1ª pessoa). Duas tentativas antes deram ERROR no Instagram (arquivo recém-commitado; o GitHub Pages ainda não tinha publicado); passou 3 min depois, sem mudar o arquivo. Fala igual à v1. Fernando vai apagar o trial v1 (18100358093679798) no app.
 - 30/12 02:40 (Recife) · Claude · cortes 28–32 (commit ae3e84f) conferidos: OCR da legenda queimada sem palavra duplicada; legendas batem com a fala; "Leon" (nome do filho do Boris) tirado da legenda do 29. Fernando pediu Trial Reel às 08h de Brasília de 30/12; agendado lembrete nesta sessão.
   - 28 E quebrei, vendi os dois carros (Arnaldo) · 29 Eu não devo nada a ninguém (Boris) · 30 Primeiro salário de médico (Boris) · 31 Bateu muito a cara na parede (Nicole) · 32 O meu primeiro fracasso (Eduardo)
+- 30/12 08:02–08:07 (Recife): cortes 28–32 publicados como Trial Reel (MANUAL), com capa do editor e legenda do commit 60cd0c5:
+  - 28 E quebrei, vendi os dois carros (Arnaldo): 18105666761451802 · https://www.instagram.com/reel/Dhkfyx_ysOD/
+  - 29 Eu não devo nada a ninguém (Boris): 18052216127684654 · https://www.instagram.com/reel/DhkgA3mPvrn/
+  - 30 Primeiro salário de médico (Boris): 18040207769881490 · https://www.instagram.com/reel/DhkgJA5Namn/
+  - 31 Bateu muito a cara na parede (Nicole): 18125097332013978 · https://www.instagram.com/reel/DhkgTM4BUvC/
+  - 32 O meu primeiro fracasso (Eduardo): 18179333515459285 · https://www.instagram.com/reel/DhkgZoThqru/
