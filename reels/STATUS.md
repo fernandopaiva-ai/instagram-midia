@@ -68,3 +68,5 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
   - 30 Primeiro salário de médico (Boris): 18040207769881490 · https://www.instagram.com/reel/DhkgJA5Namn/
   - 31 Bateu muito a cara na parede (Nicole): 18125097332013978 · https://www.instagram.com/reel/DhkgTM4BUvC/
   - 32 O meu primeiro fracasso (Eduardo): 18179333515459285 · https://www.instagram.com/reel/DhkgZoThqru/
+- 30/12 · REGRA (Fernando): Claude não edita vídeo nem capa (nem corte, nem quadro de capa escolhido por thumb_offset). Vídeo e capa vêm prontos da área de edição no GitHub; Claude avalia, aponta o problema e discute antes de publicar.
+- 30/12 · Pendente: capas 28–31 mostram o Fábio com nome e logo do convidado; nos vídeos 29, 30 e 31 a tarja chama o Fábio de "Fernando Paiva, Sócio da Audens Group". Apontado para a edição.
