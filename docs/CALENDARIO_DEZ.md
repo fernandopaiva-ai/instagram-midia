@@ -107,3 +107,13 @@ Fonte: Windsor (mídias de 01 a 17/12, lidas 17/12 15:50) × STATUS.md × transf
 Reservados: Potencial é aposta (19/12; sobrepõe "Conte o resultado"), Antes de abrir uma vaga (31/12; mesma tese de "Defina o problema"), Quanto mais alto, menos é salário (12/12; mesma tese de P12), Decisões certas tomadas tarde (10/12; mesma tese de P08), P01 Casa Amarela (repetida), P04/P05/P06/P10 (dependem de confirmação, janeiro), Autonomia (copy aprovada, sem arte; janeiro).
 Descartados para dezembro: notícias C de 18 e 30/12 (estoque cobre as datas), Natal, Aplicação real de IA e Livro (sem relato), Microsoft (pastas 18/12 e 25/12: notícia de out/2025, não é nova), Duda (copy recusada por Fernando).
 Reels: Pescar (grade 23/12) já saiu no feed em 14/12, sai da grade. Próximos reels no feed escolhidos pelo desempenho dos trials.
+
+## Fixados do perfil (decisão de Fernando em 30/12)
+Fernando fixa pelo app (a API não fixa):
+1. Quem eu sou (provisório): "Audens virou escola", https://www.instagram.com/p/DhAc_7nDtrV/
+2. Minha tese: "Aos 23 anos, me deram 11 pessoas para liderar", https://www.instagram.com/p/Dg3VFPWCC7M/
+3. Onde me ouvir: reel "Gente boa muda o negócio" (Victor), https://www.instagram.com/reel/DgyQOozBLm8/
+
+Pendências:
+- Post de trajetória completa (das lojas à Audens) para substituir o fixado 1.
+- O link da bio leva só ao YouTube; o Spotify (Perspectiva Executiva) não tem caminho a partir do perfil.
