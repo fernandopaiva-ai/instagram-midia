@@ -82,3 +82,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
   - 30 Primeiro salário (vídeo v2 + capa v2): 18040736471875463 · https://www.instagram.com/reel/DhlJ40Xq4Jw/
   - 31 Bateu muito (capa v2): 18124988206967384 · https://www.instagram.com/reel/DhlKEfLhbEx/
   - 32 Primeiro fracasso (capa v3): 18362822443171895 · https://www.instagram.com/reel/DhlKMYsvT8f/
+- 30/12 12:18 NY · Fernando pediu o 26 Um ano chorando toda noite no feed às 14h (NY = 16h Brasília). Revisado pelo checklist: gancho na abertura, tarja do Eduardo correta, plano do Fernando nítido, capa (Fernando) única entre as publicadas, legenda sem nome da filha. Agendado para 14h NY, reel normal com @audensedu; @ do Eduardo pendente. Trial 26 (4.998 views) fica no ar.
