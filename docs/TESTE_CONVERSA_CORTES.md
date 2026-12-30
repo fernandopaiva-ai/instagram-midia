@@ -11,6 +11,7 @@ Próximos 3 cortes do Audens Podcast publicados no @fernando_paiva. Muda a legen
 3. Regras: Fernando contrata, não demite; "quase 1.000 empresas atendidas" sempre com significado; sem travessão (inclusive meia-risca em intervalo de anos), hashtag, jargão ou frase motivacional; sem dado de cliente, candidato ou lead; número só com fonte.
 4. A legenda não promete o que o episódio não entrega.
 5. Checklist de vídeo e capa (docs/CHECKLIST_REELS.md).
+7. Minuto em que o trecho começa no episódio completo, registrado pela edição no arquivo do corte (reels/capas/minuto_<nome>.txt). Sem minuto, o corte não entra no teste.
 6. Aprovação explícita de Fernando, post a post.
 Se algo falhar: não sobe, devolve com o apontamento.
 
@@ -21,6 +22,13 @@ Se algo falhar: não sobe, devolve com o apontamento.
 - A API não fixa comentário: Claude posta o comentário, Fernando fixa pelo app.
 - Faixa de comentários em dezembro: a maioria dos cortes teve 0 ou 1; os melhores tiveram 7 a 9. Meta de 10+ fica acima de qualquer corte do mês.
 - Meia-risca em "(2017–2018)" nas legendas do Eduardo trocada por "(2017 a 2018)" nos arquivos. Posts já publicados com a meia-risca só mudam editando no app.
+
+## Emenda de 30/12/2026 (decisão de Fernando: opção A)
+Comentário fixado de cada corte do teste:
+"Episódio completo com [convidado] no YouTube, primeiro link da bio. Comenta EPISÓDIO que eu te respondo aqui com o minuto exato desse trecho."
+Resposta a quem comentar EPISÓDIO: no próprio comentário, com o nome do episódio e o minuto em que o trecho começa. Sem link (link em comentário não é clicável).
+Operação: Claude posta o comentário logo após publicar; Fernando fixa pelo app (a API não fixa comentário).
+Leitura da meta: 10+ Comments em pelo menos 2 dos 3 cortes = sucesso. Entre 5 e 9 Comments nos três cortes = sucesso parcial; o ajuste é na pergunta, não no formato. Abaixo disso = rever a pergunta da legenda.
 
 ## Registro por corte (48 h depois)
 | Corte | Data | Link | Pergunta usada | Views | Comments | Shares | Saves | Follows | EPISÓDIO |
