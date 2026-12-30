@@ -76,3 +76,9 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
 - 30/12 · Capas repetidas (mesmo quadro): 20 = 31, 21 = 28, 29 = 30, 26 = 32 v2.
 - 30/12 11:45 NY · Claude · revisão do commit 1abf012 pelo checklist: capas v2/v3 de 24, 28, 30, 31 e 32 aprovadas (Fernando na capa, nítidas, logo e nome no canto superior esquerdo, nenhuma repete outra capa; a 31 v2 é parecida com a 16 v2 "Trabalho em equipe", que nunca foi publicada). 30 v2 aprovado: tarja sobre o Boris removida (24–26 s), close desfocado trocado por plano aberto nítido (35–37 s), áudio idêntico ao v1 (md5 do PCM), mesma duração 57,03 s.
 - Views dos testes em 30/12 ~11:40 NY: 24 = 686 (desde 28/12), 28 = 377, 29 = 833, 30 = 1.864, 31 = 170. O teste 32 (18179333515459285) não aparece mais na conta.
+- 30/12 14:07–14:12 (Recife) · Fernando escolheu a opção A (apagar os testes antigos e subir de novo). A conexão não consegue apagar (a conta está ligada por Instagram Login), então Fernando apaga pelo app: 24 Dhgrt_nh1ow, 28 Dhkfyx_ysOD, 30 DhkgJA5Namn, 31 DhkgTM4BUvC. Novos Trial Reels (MANUAL):
+  - 24 Caixa de raio-X (capa v3): 17984641481921162 · https://www.instagram.com/reel/DhlJmb6BRpY/
+  - 28 E quebrei (capa v2): 17920075851565567 · https://www.instagram.com/reel/DhlJtoMslcm/
+  - 30 Primeiro salário (vídeo v2 + capa v2): 18040736471875463 · https://www.instagram.com/reel/DhlJ40Xq4Jw/
+  - 31 Bateu muito (capa v2): 18124988206967384 · https://www.instagram.com/reel/DhlKEfLhbEx/
+  - 32 Primeiro fracasso (capa v3): 18362822443171895 · https://www.instagram.com/reel/DhlKMYsvT8f/
