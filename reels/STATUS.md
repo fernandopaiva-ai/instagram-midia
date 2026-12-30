@@ -69,4 +69,5 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
   - 31 Bateu muito a cara na parede (Nicole): 18125097332013978 · https://www.instagram.com/reel/DhkgTM4BUvC/
   - 32 O meu primeiro fracasso (Eduardo): 18179333515459285 · https://www.instagram.com/reel/DhkgZoThqru/
 - 30/12 · REGRA (Fernando): Claude não edita vídeo nem capa (nem corte, nem quadro de capa escolhido por thumb_offset). Vídeo e capa vêm prontos da área de edição no GitHub; Claude avalia, aponta o problema e discute antes de publicar.
-- 30/12 · Pendente: capas 28–31 mostram o Fábio com nome e logo do convidado; nos vídeos 29, 30 e 31 a tarja chama o Fábio de "Fernando Paiva, Sócio da Audens Group". Apontado para a edição.
+- 30/12 · Pendente (corrigido 11:20 NY): capas 28–31 mostram o Fernando (camisa polo azul), não o convidado — reprova item 4; 29 e 30 com a mesma imagem — reprova item 5. A tarja "Fernando Paiva" nos vídeos 29 e 31 está sobre o Fernando (correta).
+- 30/12 · Corte 30 (Primeiro salário de médico), apontado por Fernando e conferido quadro a quadro: 24–26s tarja "Fernando Paiva, Sócio da Audens Group" sobre o rosto do Boris enquanto ele fala; 35–37,5s close do Fernando ampliado e desfocado, sem tarja. Reprovado (itens 4 e 6). Correção é da edição.
