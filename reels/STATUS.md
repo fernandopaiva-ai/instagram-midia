@@ -92,3 +92,4 @@ Legendas aprovadas: as do REELS.md da R2, com o CTA fixo no fim.
   - 30 Primeiro salário (vídeo v2, capa v2): 17940426486410260 · https://www.instagram.com/reel/Dhnhg54vWU8/
   - 32 Primeiro fracasso (capa v3): 18114377162347111 · https://www.instagram.com/reel/DhnhqlbBDXq/
   - Vigilância: views 3 h depois (13:15 NY). Gatilho de parada: os dois abaixo de 100 views em 3 h → não republicar 24, 28 e 31 e pedir versão nova à edição.
+- 31/12 13:15 NY · Vigilância 3 h: 30 v2 = 0 views; 32 v3 = 12 views (10 contas, 80% pularam em 3 s). Os dois abaixo de 100: gatilho de parada acionado. Não republicar 24, 28 e 31; só com versão nova da edição (abertura e corte diferentes). Para comparar: 29, publicado ontem às 08h como primeira subida, tinha 1.920.
