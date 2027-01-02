@@ -9,5 +9,6 @@ Claude revisa e assiste o material antes de publicar. Não edita vídeo nem capa
 5. Sem imagem repetida entre capas, inclusive entre episódios diferentes (comparar com todas as capas já usadas); a imagem tem que ser do próprio episódio.
 6. Legenda queimada no vídeo sem erro (conferir por OCR, ex.: "com com"), e tarja de nome com a pessoa certa.
 7. Legenda do post confere com a fala; sem nome de familiar ou dado que não se confirma; sem link de fonte.
+8. Estrutura da legenda (Fernando, 02/01/2027): história do corte, depois um ensinamento que nasce da narrativa (sem clichê), depois a pergunta de posição. Sem a linha "Siga @fernando_paiva" em nenhum post, reel ou estático.
 
 Se algum item falhar, não sobe: avisa Fernando com o item, o corte e o que está errado.

@@ -33,3 +33,6 @@ Leitura da meta: 10+ Comments em pelo menos 2 dos 3 cortes = sucesso. Entre 5 e 
 ## Registro por corte (48 h depois)
 | Corte | Data | Link | Pergunta usada | Views | Comments | Shares | Saves | Follows | EPISÓDIO |
 |---|---|---|---|---|---|---|---|---|---|
+
+## Ajuste de 02/01/2027 (Fernando)
+Sai a linha "Siga @fernando_paiva" de todas as legendas. Cada legenda passa a ter: história do corte, um ensinamento que nasce da narrativa e a pergunta de posição.
