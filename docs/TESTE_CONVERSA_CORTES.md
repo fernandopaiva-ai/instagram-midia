@@ -36,3 +36,5 @@ Leitura da meta: 10+ Comments em pelo menos 2 dos 3 cortes = sucesso. Entre 5 e 
 
 ## Ajuste de 02/01/2027 (Fernando)
 Sai a linha "Siga @fernando_paiva" de todas as legendas. Cada legenda passa a ter: história do corte, um ensinamento que nasce da narrativa e a pergunta de posição.
+| 31 Nicole | 02/01 10:32 | https://www.instagram.com/reel/Dhsfaodsd1x/ | Você fecharia contrato com um fornecedor em recuperação judicial? | | | | | | |
+| 28 Arnaldo | 02/01 10:33 | https://www.instagram.com/reel/Dhsfg2VBTlM/ | Você colocaria para liderar a sua empresa alguém que já quebrou um negócio? | | | | | | |
